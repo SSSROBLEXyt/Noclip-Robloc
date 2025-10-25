@@ -1,5 +1,5 @@
 
-# Noclip-Robloc
+# Noclip-roblox
 
 ## NoClip (script description)
 
